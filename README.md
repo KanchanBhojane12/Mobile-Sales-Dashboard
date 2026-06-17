@@ -1,4 +1,4 @@
-# Mobile-Sales-Dashboard# 📱 Mobile Sales Dashboard
+📱 Mobile Sales Dashboard
 
 > A Power BI project analyzing mobile phone sales across Indian cities, brands, models, and payment methods — with month-to-date tracking and year-over-year comparison.
 
